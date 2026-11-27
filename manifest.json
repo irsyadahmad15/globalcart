@@ -1,0 +1,9 @@
+{
+  "name": "GlobalCart Marketplace",
+  "short_name": "GlobalCart",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fc",
+  "theme_color": "#111827",
+  "description": "Discover products from independent sellers around the world."
+}
